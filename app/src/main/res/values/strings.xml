@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">API LIST</string>
+
+    <string name="input_section_title">Ingresa los Datos</string>
+    <string name="label_producto">NOMBRE DE LA EMPRESA</string>
+    <string name="hint_producto">Escribe el nombre de la empresa</string>
+    <string name="label_descripcion">ABREVIATURA</string>
+    <string name="hint_descripcion">Agrega una abreviatura</string>
+    <string name="label_cantidad">NÚMERO DE TELÉFONO</string>
+    <string name="label_unidad">DOMICILIO</string>
+    <string name="label_estado">CONTACTO</string>
+    <string name="label_categoria">OBSERVACIONES</string>
+    <string name="btn_add_item">Agregar Empresa</string>
+
+    <string name="list_title">Mis Elementos</string>
+    <string name="item_count">0 items</string>
+    <string name="empty_list_message">No hay elementos en la lista.\nAgrega uno usando el formulario superior.</string>
+
+    <!-- Item de Lista -->
+    <string name="item_icon">Icono del elemento</string>
+    <string name="sample_item_title">Título del Elemento</string>
+    <string name="sample_item_description">Descripción detallada del elemento</string>
+    <string name="item_action">Acción del elemento</string>
+</resources>
